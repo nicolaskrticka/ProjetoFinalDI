@@ -8,12 +8,17 @@
   <link href="css/style.css" rel="stylesheet">
 </head>
 <body>
+  <!-- Link escondido que pula direto ao conteúdo (acessibilidade) -->
   <a href="#conteudo" class="pular">Pular para o conteúdo</a>
+  <!-- Barra de navegação fixa no topo -->
   <nav class="navbar navbar-expand-md sticky-top barra">
     <div class="container">
+      <!-- Nome do site (leva ao topo) -->
       <a class="navbar-brand fw-bold" href="#topo">🌐 NetBásico</a>
+      <!-- Botão do menu que aparece no celular -->
       <button class="navbar-toggler" data-bs-toggle="collapse" data-bs-target="#menu" aria-label="Abrir menu"><span class="navbar-toggler-icon"></span></button>
       <div class="collapse navbar-collapse" id="menu">
+        <!-- Links do menu (levam às seções) -->
         <ul class="navbar-nav me-auto">
           <li class="nav-item"><a class="nav-link" href="#explorar">Explorar</a></li>
           <li class="nav-item"><a class="nav-link" href="#osi">Modelo OSI</a></li>
@@ -21,23 +26,32 @@
           <li class="nav-item"><a class="nav-link" href="#curiosidades">Curiosidades</a></li>
           <li class="nav-item"><a class="nav-link" href="#contato">Contato</a></li>
         </ul>
+        <!-- Botão que abre o painel de acessibilidade -->
         <button class="btn btn-outline-light btn-sm me-2" data-bs-toggle="offcanvas" data-bs-target="#acess">♿ Acessibilidade</button>
+        <!-- Botão para sair do site -->
         <button id="btnSair" class="btn btn-light btn-sm">Sair</button>
       </div>
     </div>
   </nav>
 
+  <!-- Painel lateral de acessibilidade -->
   <div class="offcanvas offcanvas-end" id="acess" tabindex="-1" aria-label="Acessibilidade">
     <div class="offcanvas-header"><h2 class="h5">Acessibilidade</h2><button class="btn-close" data-bs-dismiss="offcanvas" aria-label="Fechar"></button></div>
     <div class="offcanvas-body d-grid gap-2 align-content-start">
+      <!-- Alterna modo claro/escuro -->
       <button id="btnTema" class="btn btn-outline-primary">🌙 Modo escuro</button>
+      <!-- Aumenta a fonte -->
       <button id="btnMais" class="btn btn-outline-primary">A+ Aumentar fonte</button>
+      <!-- Diminui a fonte -->
       <button id="btnMenos" class="btn btn-outline-primary">A- Diminuir fonte</button>
+      <!-- Liga/desliga alto contraste -->
       <button id="btnContraste" class="btn btn-outline-primary">Alto contraste</button>
+      <!-- Volta ao padrão -->
       <button id="btnReset" class="btn btn-outline-secondary">Restaurar padrão</button>
     </div>
   </div>
 
+  <!-- Topo da página (hero) com título e chamada -->
   <header id="topo" class="hero text-white text-center">
     <div class="container py-5">
       <p class="selo">Redes de Computadores • Conceitos básicos</p>
@@ -47,29 +61,37 @@
     </div>
   </header>
 
+  <!-- Conteúdo principal da página -->
   <main id="conteudo" class="container my-5">
+    <!-- Carrossel de imagens (troca sozinho) -->
     <div id="car" class="carousel slide mb-5 shadow" data-bs-ride="carousel">
+      <!-- Bolinhas que mostram o slide atual -->
       <div class="carousel-indicators">
         <button data-bs-target="#car" data-bs-slide-to="0" class="active" aria-label="Slide 1"></button>
         <button data-bs-target="#car" data-bs-slide-to="1" aria-label="Slide 2"></button>
         <button data-bs-target="#car" data-bs-slide-to="2" aria-label="Slide 3"></button>
         <button data-bs-target="#car" data-bs-slide-to="3" aria-label="Slide 4"></button>
       </div>
+      <!-- Os 4 slides: imagem + legenda -->
       <div class="carousel-inner rounded-4">
         <div class="carousel-item active"><img src="img/topologia.svg" class="d-block w-100" alt="Cinco computadores ligados a um dispositivo central"><div class="carousel-caption legenda"><h2 class="h5">Topologias</h2><p class="mb-0">O desenho da rede define seu custo e sua resistência a falhas.</p></div></div>
         <div class="carousel-item"><img src="img/cabos.svg" class="d-block w-100" alt="Cabo ligando dois dispositivos"><div class="carousel-caption legenda"><h2 class="h5">Cabos</h2><p class="mb-0">Par trançado, fibra óptica e coaxial: cada um tem seu uso.</p></div></div>
         <div class="carousel-item"><img src="img/protocolos.svg" class="d-block w-100" alt="Três máquinas trocando mensagens"><div class="carousel-caption legenda"><h2 class="h5">Protocolos</h2><p class="mb-0">As regras que permitem que equipamentos diferentes se entendam.</p></div></div>
         <div class="carousel-item"><img src="img/wifi.svg" class="d-block w-100" alt="Ondas de sinal Wi-Fi"><div class="carousel-caption legenda"><h2 class="h5">Redes sem fio</h2><p class="mb-0">O Wi-Fi leva os dados pelo ar usando ondas de rádio.</p></div></div>
       </div>
+      <!-- Botões anterior/próximo -->
       <button class="carousel-control-prev" data-bs-target="#car" data-bs-slide="prev"><span class="carousel-control-prev-icon"></span><span class="visually-hidden">Anterior</span></button>
       <button class="carousel-control-next" data-bs-target="#car" data-bs-slide="next"><span class="carousel-control-next-icon"></span><span class="visually-hidden">Próximo</span></button>
     </div>
 
+    <!-- Seção de pesquisa com abas e cartões -->
     <section id="explorar" class="mb-5">
       <h2 class="titulo">Explorar conceitos</h2>
       <p>Escolha uma aba ou pesquise por um termo (por exemplo: DNS, fibra, porta 443).</p>
       <label for="busca" class="form-label visually-hidden">Pesquisar</label>
+      <!-- Campo de busca (filtra os cartões) -->
       <input id="busca" type="search" class="form-control form-control-lg mb-3" placeholder="🔍 Pesquisar conceito...">
+      <!-- Abas por categoria (usadas pelo main.js) -->
       <ul class="nav nav-pills mb-3" id="abas">
         <li class="nav-item"><button class="nav-link active" data-cat="Todos">Todos</button></li>
         <li class="nav-item"><button class="nav-link" data-cat="Protocolo">Protocolos</button></li>
@@ -77,13 +99,17 @@
         <li class="nav-item"><button class="nav-link" data-cat="Equipamento">Equipamentos</button></li>
         <li class="nav-item"><button class="nav-link" data-cat="Topologia">Topologias</button></li>
       </ul>
+      <!-- Mostra quantos conceitos foram encontrados -->
       <p id="contagem" class="small" aria-live="polite"></p>
+      <!-- Aqui o main.js desenha os cartões -->
       <div id="cartoes" class="row g-4"></div>
     </section>
 
+    <!-- Seção do modelo OSI -->
     <section id="osi" class="mb-5">
       <h2 class="titulo">Modelo OSI: 7 camadas</h2>
       <p>O modelo OSI divide a comunicação em camadas. Cada camada cuida de uma tarefa e conversa só com a vizinha.</p>
+      <!-- Tabela que rola de lado no celular -->
       <div class="table-responsive"><table class="table table-striped align-middle">
         <caption>Camadas do modelo OSI, com exemplos de protocolos e equipamentos</caption>
         <thead><tr><th>Camada</th><th>Função</th><th>Exemplos</th></tr></thead>
@@ -98,6 +124,7 @@
         </tbody></table></div>
     </section>
 
+    <!-- Seção de endereços (IP, MAC, máscara) -->
     <section id="enderecos" class="mb-5">
       <h2 class="titulo">Endereços na rede</h2>
       <div class="row g-4">
@@ -107,6 +134,7 @@
       </div>
     </section>
 
+    <!-- Seção de curiosidades (acordeão) -->
     <section id="curiosidades" class="mb-5">
       <h2 class="titulo">Curiosidades</h2>
       <div class="accordion" id="cur">
@@ -116,18 +144,22 @@
       </div>
     </section>
 
+    <!-- Seção de contato -->
     <section id="contato" class="mb-5">
       <h2 class="titulo">Contato</h2>
       <div class="row g-4"><div class="col-lg-6">
+        <!-- Formulário de contato (validado no main.js) -->
         <form id="formContato" novalidate>
           <label for="nome" class="form-label">Nome</label>
           <input id="nome" class="form-control mb-2">
           <label for="email" class="form-label">E-mail</label>
           <input id="email" type="email" class="form-control mb-2">
           <label for="assunto" class="form-label">Assunto</label>
+          <!-- Lista para escolher o assunto -->
           <select id="assunto" class="form-select mb-2"><option>Dúvida</option><option>Sugestão</option><option>Erro no site</option></select>
           <label for="msg" class="form-label">Mensagem</label>
           <textarea id="msg" class="form-control mb-3" rows="4"></textarea>
+          <!-- Mensagem de erro ou sucesso do formulário -->
           <p id="retorno" role="status"></p>
           <button class="btn btn-primary btn-lg">Enviar mensagem</button>
         </form></div>
@@ -135,12 +167,16 @@
     </section>
   </main>
 
+  <!-- Rodapé do site -->
   <footer class="rodape text-center py-4">
     <p class="mb-1 fw-bold">🌐 NetBásico – Projeto Final de Desenvolvimento de Interfaces</p>
     <p class="small mb-0">Feito com HTML, CSS, JavaScript e Bootstrap • <a href="#topo">Voltar ao topo</a></p>
   </footer>
+  <!-- JS do Bootstrap (carrossel, abas, painel) -->
   <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+  <!-- Dados dos cartões -->
   <script src="js/dados.js"></script>
+  <!-- Lógica do site -->
   <script src="js/main.js"></script>
 </body>
 </html>
