@@ -1,6 +1,6 @@
 #  ${\color{red}ProjetoFinalDI}$
 
-## Primeira Versao do Projeto Final ( Simples porem boa base para a V2 )
+##Projeto Final
 
 - Tema escolhido : Redes de Computadores
 - Site divido entre pagina principal e pagina de login
