@@ -8,17 +8,17 @@
   <link href="css/style.css" rel="stylesheet">
 </head>
 <body>
-  <!-- Link escondido que pula direto ao conteúdo (acessibilidade) -->
+  <!-- link q pula pro conteudo -->
   <a href="#conteudo" class="pular">Pular para o conteúdo</a>
-  <!-- Barra de navegação fixa no topo -->
+  <!-- nav bar -->
   <nav class="navbar navbar-expand-md sticky-top barra">
     <div class="container">
-      <!-- Nome do site (leva ao topo) -->
+      <!-- nome do site -->
       <a class="navbar-brand fw-bold" href="#topo">🌐 NetBásico</a>
-      <!-- Botão do menu que aparece no celular -->
+      <!-- botao do menu que aparece no celular -->
       <button class="navbar-toggler" data-bs-toggle="collapse" data-bs-target="#menu" aria-label="Abrir menu"><span class="navbar-toggler-icon"></span></button>
       <div class="collapse navbar-collapse" id="menu">
-        <!-- Links do menu (levam às seções) -->
+        <!-- links do menu , acessa as secoes-->
         <ul class="navbar-nav me-auto">
           <li class="nav-item"><a class="nav-link" href="#explorar">Explorar</a></li>
           <li class="nav-item"><a class="nav-link" href="#osi">Modelo OSI</a></li>
@@ -51,7 +51,7 @@
     </div>
   </div>
 
-  <!-- Topo da página (hero) com título e chamada -->
+  <!-- Topo da página-->
   <header id="topo" class="hero text-white text-center">
     <div class="container py-5">
       <p class="selo">Redes de Computadores • Conceitos básicos</p>
@@ -61,7 +61,7 @@
     </div>
   </header>
 
-  <!-- Conteúdo principal da página -->
+  <!-- Conteúdo principal da página , a main -->
   <main id="conteudo" class="container my-5">
     <!-- Carrossel de imagens (troca sozinho) -->
     <div id="car" class="carousel slide mb-5 shadow" data-bs-ride="carousel">
@@ -72,7 +72,7 @@
         <button data-bs-target="#car" data-bs-slide-to="2" aria-label="Slide 3"></button>
         <button data-bs-target="#car" data-bs-slide-to="3" aria-label="Slide 4"></button>
       </div>
-      <!-- Os 4 slides: imagem + legenda -->
+      <!-- o carrossel + legendas-->
       <div class="carousel-inner rounded-4">
         <div class="carousel-item active"><img src="img/topologia.svg" class="d-block w-100" alt="Cinco computadores ligados a um dispositivo central"><div class="carousel-caption legenda"><h2 class="h5">Topologias</h2><p class="mb-0">O desenho da rede define seu custo e sua resistência a falhas.</p></div></div>
         <div class="carousel-item"><img src="img/cabos.svg" class="d-block w-100" alt="Cabo ligando dois dispositivos"><div class="carousel-caption legenda"><h2 class="h5">Cabos</h2><p class="mb-0">Par trançado, fibra óptica e coaxial: cada um tem seu uso.</p></div></div>
@@ -89,7 +89,7 @@
       <h2 class="titulo">Explorar conceitos</h2>
       <p>Escolha uma aba ou pesquise por um termo (por exemplo: DNS, fibra, porta 443).</p>
       <label for="busca" class="form-label visually-hidden">Pesquisar</label>
-      <!-- Campo de busca (filtra os cartões) -->
+      <!-- filtrar cartoes -->
       <input id="busca" type="search" class="form-control form-control-lg mb-3" placeholder="🔍 Pesquisar conceito...">
       <!-- Abas por categoria (usadas pelo main.js) -->
       <ul class="nav nav-pills mb-3" id="abas">
